@@ -75,3 +75,14 @@ Ticket records are stored locally using Java object serialization in `helpdesk-d
 - User authentication
 - Email notifications
 - Web-based interface
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](<Image 14-12-26 at 21.06.png>)
+
+### Ticket Details
+![Ticket Details](<Image 20-12-26 at 13.20.png>)
+
+### Service Analytics
+![Service Analytics](<Image 20-12-26 at 13.21.png>)
